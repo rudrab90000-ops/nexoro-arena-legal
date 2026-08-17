@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NEXORO ARENA — Legal Center</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: Arial, sans-serif;
+      background: #08090d;
+      color: white;
+    }
+
+    .container {
+      width: min(700px, 90%);
+      text-align: center;
+      padding: 50px 25px;
+    }
+
+    .logo {
+      font-size: 46px;
+      font-weight: 900;
+      letter-spacing: 3px;
+      background: linear-gradient(90deg, #8b5cf6, #38bdf8);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .subtitle {
+      color: #9ca3af;
+      margin-top: 12px;
+      margin-bottom: 45px;
+      font-size: 17px;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+    }
+
+    .card {
+      display: block;
+      text-decoration: none;
+      color: white;
+      padding: 30px 20px;
+      border-radius: 18px;
+      border: 1px solid #292d3a;
+      background: #14161e;
+      transition: .25s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      border-color: #8b5cf6;
+      box-shadow: 0 15px 40px rgba(139, 92, 246, .15);
+    }
+
+    .icon {
+      font-size: 35px;
+      margin-bottom: 12px;
+    }
+
+    .card h2 {
+      margin-bottom: 8px;
+    }
+
+    .card p {
+      color: #9ca3af;
+      font-size: 14px;
+    }
+
+    footer {
+      margin-top: 45px;
+      color: #5f6472;
+      font-size: 13px;
+    }
+
+    @media (max-width: 600px) {
+      .cards {
+        grid-template-columns: 1fr;
+      }
+
+      .logo {
+        font-size: 34px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <main class="container">
+
+    <div class="logo">NEXORO ARENA</div>
+
+    <p class="subtitle">
+      Official Legal & Privacy Center
+    </p>
+
+    <div class="cards">
+
+      <a class="card" href="/terms.html">
+        <div class="icon">📜</div>
+        <h2>Terms of Service</h2>
+        <p>
+          Read the terms and conditions for using NEXORO ARENA.
+        </p>
+      </a>
+
+      <a class="card" href="/privacy.html">
+        <div class="icon">🔐</div>
+        <h2>Privacy Policy</h2>
+        <p>
+          Learn how NEXORO ARENA handles and protects information.
+        </p>
+      </a>
+
+    </div>
+
+    <footer>
+      © 2026 NEXORO ARENA. All rights reserved.
+    </footer>
+
+  </main>
+
+</body>
+</html>
